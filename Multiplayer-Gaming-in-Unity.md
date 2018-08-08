@@ -5,4 +5,4 @@ So the first thing to do was to find out how we could implement this. One option
 
 So I moved on from this idea and decided to see if unity had any features or APIs that could be used to achieve the same thing. Luckily enough they do and I used a Grouping of Tutorial videos on YouTube to create a small project that could create a Client Server setup for a simple multiplayer game. That Project can be found in this Project.
 
-
+The feature i called UNET, this allows for a host server to send the information needed for multiplayer gaming to each client. it also allows each client to send commands to the server, for example "My character is moving left", the sever then knows the character is moving left and informs the clients. This is useful to keep the movement of each character as accurate as possible.
