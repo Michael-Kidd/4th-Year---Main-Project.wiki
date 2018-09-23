@@ -3,3 +3,6 @@ Each topic will have its own heading
 
 ## Docker
 [Docker Overview](https://medium.freecodecamp.org/docker-quick-start-video-tutorials-1dfc575522a0) covers the fundamentals of wht docker is and has a tutorial of using docker on a mac. 
+[Docker for Windows](https://docs.docker.com/docker-for-windows/install/)
+[Docker for Mac](https://docs.docker.com/docker-for-mac/)
+
