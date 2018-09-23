@@ -1,0 +1,5 @@
+# Just Some links to where we are researching from
+Each topic will have its own heading 
+
+## Docker
+[Docker Overview](https://medium.freecodecamp.org/docker-quick-start-video-tutorials-1dfc575522a0) covers the fundamentals of wht docker is and has a tutorial of using docker on a mac. 
