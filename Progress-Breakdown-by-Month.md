@@ -1,5 +1,11 @@
 ## September
 
+* By the end of September we have the basic implementation of the game working. PC and VR players can join the game and see each other move, either over a Local area connection or through a Wide area network using the host players IP address.
+* Basic VR hand and head tracking implemented.
+* Simple physics for the VR and PC player prefabs implemented.
+
+<a href="https://www.youtube.com/watch?v=S0ocfDS3oMQ&t" rel="some text">![Video Demo of App](http://www.google.com.au/images/nav_logo7.png)]</a>
+
 [Video Demo of App](https://www.youtube.com/watch?v=S0ocfDS3oMQ&t)
 
 [September Progress meeting](https://www.youtube.com/watch?v=k3aIN3uwrOE)
