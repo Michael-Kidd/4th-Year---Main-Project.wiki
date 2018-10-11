@@ -4,7 +4,7 @@
 * Basic VR hand and head tracking implemented.
 * Simple physics for the VR and PC player prefabs implemented.
 
-<a href="https://www.youtube.com/watch?v=S0ocfDS3oMQ&t" rel="some text">![Video Demo of App](http://www.google.com.au/images/nav_logo7.png)]</a>
+<a href="https://www.youtube.com/watch?v=S0ocfDS3oMQ&t" rel="some text">![Video Demo of App](https://github.com/Michael-Kidd/4th-Year---Main-Project/blob/master/images/Video1.PNG)]</a>
 
 [Video Demo of App](https://www.youtube.com/watch?v=S0ocfDS3oMQ&t)
 
